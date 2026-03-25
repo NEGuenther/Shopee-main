@@ -1,0 +1,21 @@
+[11096:12580:0325/194458.117:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:225] No machine level policy manager exists.
+[12692:12140:0325/194458.450:ERROR:ui\gl\direct_composition_support.cc:612] AMD VideoProcessorGetOutputExtension failed: Erro não especificado (0x80004005)
+[12692:12140:0325/194459.680:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:252] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[12692:12140:0325/194459.692:ERROR:gpu\command_buffer\service\shared_image\shared_image_manager.cc:252] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[12692:9860:0325/194500.834:WARNING:ui\gl\angle_platform_impl.cc:52] HLSLCompiler.cpp:254 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(127,3-70): warning X3557: loop only executes for 1 iteration(s), forcing loop to unroll
+
+[11096:12580:0325/194503.117:INFO:CONSOLE:79] "ErrorUtils caught an error:
+
+[storage] storage bucket persistence denied (aquire-persistent-storage-denied)
+
+Subsequent non-fatal errors won't be logged; see https://fburl.com/debugjs. [object Object]", source: https://static.whatsapp.net/rsrc.php/v4/yX/r/WEEOGDEKRKz.js (79)
+[11096:12580:0325/194511.433:INFO:CONSOLE:185] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/yO/r/F7wdVuiTPn2.js (185)
+[11096:4764:0325/194515.243:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[11096:4764:0325/194515.306:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: PHONE_REGISTRATION_ERROR
+[11096:4764:0325/194515.393:ERROR:google_apis\gcm\engine\mcs_client.cc:700]   Error code: 401  Error message: Authentication Failed: wrong_secret
+[11096:4764:0325/194515.395:ERROR:google_apis\gcm\engine\mcs_client.cc:702] Failed to log in to GCM, resetting connection.
+[11096:12580:0325/194523.989:INFO:CONSOLE:788] "WARNING: Too many active WebGL contexts. Oldest context will be lost.", source: https://static.whatsapp.net/rsrc.php/v4iESB4/yD/l/pt_BR-j/wPFJH7pnVYgYAWOwUZ_FvWQ8FLVfPji6kdfn2iVxfyqOkNTslo8BaAgfm3XkjDxOTb_SyiJt_poNeyB73JWapjAqeDEL4IkkOdz473njWPA5V4O2JLgk8d1chQkr71m7O1XB5FL87r5LrzTkGr1fWIXkaQ.js (788)
+[11096:12580:0325/194524.005:INFO:CONSOLE:788] "WARNING: Too many active WebGL contexts. Oldest context will be lost.", source: https://static.whatsapp.net/rsrc.php/v4iESB4/yD/l/pt_BR-j/wPFJH7pnVYgYAWOwUZ_FvWQ8FLVfPji6kdfn2iVxfyqOkNTslo8BaAgfm3XkjDxOTb_SyiJt_poNeyB73JWapjAqeDEL4IkkOdz473njWPA5V4O2JLgk8d1chQkr71m7O1XB5FL87r5LrzTkGr1fWIXkaQ.js (788)
+[11096:12580:0325/194524.068:INFO:CONSOLE:788] "WARNING: Too many active WebGL contexts. Oldest context will be lost.", source: https://static.whatsapp.net/rsrc.php/v4iESB4/yD/l/pt_BR-j/wPFJH7pnVYgYAWOwUZ_FvWQ8FLVfPji6kdfn2iVxfyqOkNTslo8BaAgfm3XkjDxOTb_SyiJt_poNeyB73JWapjAqeDEL4IkkOdz473njWPA5V4O2JLgk8d1chQkr71m7O1XB5FL87r5LrzTkGr1fWIXkaQ.js (788)
+[11096:12580:0325/194524.068:INFO:CONSOLE:788] "WARNING: Too many active WebGL contexts. Oldest context will be lost.", source: https://static.whatsapp.net/rsrc.php/v4iESB4/yD/l/pt_BR-j/wPFJH7pnVYgYAWOwUZ_FvWQ8FLVfPji6kdfn2iVxfyqOkNTslo8BaAgfm3XkjDxOTb_SyiJt_poNeyB73JWapjAqeDEL4IkkOdz473njWPA5V4O2JLgk8d1chQkr71m7O1XB5FL87r5LrzTkGr1fWIXkaQ.js (788)

@@ -1,0 +1,5 @@
+[6384:13772:0325/202257.259:INFO:components\enterprise\browser\controller\chrome_browser_cloud_management_controller.cc:225] No machine level policy manager exists.
+[3340:12784:0325/202257.443:ERROR:ui\gl\direct_composition_support.cc:612] AMD VideoProcessorGetOutputExtension failed: Erro não especificado (0x80004005)
+[6384:13772:0325/202258.405:INFO:CONSOLE:185] "Event handler of 'x-storagemutated-1' event must be added on the initial evaluation of worker script.", source: https://static.whatsapp.net/rsrc.php/v4/y7/r/L2oAQgaVYy0.js (185)
+[6384:4196:0325/202308.645:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
+[6384:4196:0325/202335.392:ERROR:google_apis\gcm\engine\registration_request.cc:291] Registration response error message: DEPRECATED_ENDPOINT
